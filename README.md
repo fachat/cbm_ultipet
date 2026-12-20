@@ -180,7 +180,7 @@ The current revision is 1.3A
 The known issues from the 1.2A version have been fixed.
 
 A small number of non-functional issues has been found and documented. See the
-[github list of issues](https://github.com/fachat/cbm_ultipet/issues?q=is%3Aissue%20state%3Aopen%20label%3Ar1.3a).
+[github list of issues](https://github.com/fachat/cbm_ultipet/issues?q=is%3Aissue++label%3Ar1.3a).
 
 ## Revision history
 
